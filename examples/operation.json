@@ -1,0 +1,10 @@
+{
+  "command": "blackout_shop",
+  "payload": {
+    "shop": "west-oven",
+    "start": 1015,
+    "end": 1080,
+    "reason": "停电"
+  },
+  "expected_generation": 1
+}
