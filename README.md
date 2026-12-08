@@ -12,6 +12,7 @@ python3 -m app demo
 python3 -m app deltas --limit 4
 python3 -m app --actor demo-viewer --role viewer search examples/query.json
 python3 -m app --actor demo-viewer --role viewer search examples/dirty-query.json
+python3 -m app --actor demo-viewer --role viewer survey --size 200 --seed 7
 python3 -m app operate examples/operation.json --key sample-operation
 python3 -m unittest
 ```
